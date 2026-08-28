@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="ReplyAI автоматизирует ответы, квалификацию лидов и запись на встречи во всех каналах."
+    />
+    <title>ReplyAI — AI-бот для автоматизации</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="#hero" aria-label="ReplyAI — на главную">
+          <span class="brand__mark" aria-hidden="true">
+            <i class="fa-solid fa-bolt"></i>
+          </span>
+          <span>ReplyAI</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="#hero">Возможности</a>
+          <a href="#hero">Интеграции</a>
+          <a href="#hero">Как работает</a>
+          <a href="#hero">Тарифы</a>
+        </nav>
+
+        <a class="header-action" href="#hero">Попробовать</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-navigation"
+          aria-label="Открыть меню"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-navigation" aria-label="Мобильная навигация">
+        <a href="#hero">Возможности</a>
+        <a href="#hero">Интеграции</a>
+        <a href="#hero">Как работает</a>
+        <a href="#hero">Тарифы</a>
+        <a class="mobile-nav__action" href="#hero">Попробовать</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <canvas
+          class="hero__canvas"
+          role="button"
+          tabindex="0"
+          aria-label="Интерактивный бот ReplyAI. Нажмите, чтобы он подпрыгнул"
+        ></canvas>
+
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <h1 class="hero__title" id="hero-title">
+              <span class="hero__title-accent">AI-менеджер</span>,<br />
+              который превращает сообщения в результат
+            </h1>
+
+            <p class="hero__lead">
+              ReplyAI отвечает на вопросы, квалифицирует клиентов
+              и записывает на встречи 24/7.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#hero">Попробовать бесплатно</a>
+              <a class="btn btn--ghost" href="#hero">
+                <i class="fa-solid fa-play" aria-hidden="true"></i>
+                Посмотреть демо
+              </a>
+            </div>
+
+            <ul class="hero__stats">
+              <li class="hero-stat">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <span><strong>24/7</strong> работает</span>
+              </li>
+              <li class="hero-stat">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                <span><strong>2.4 сек</strong> среднее время ответа</span>
+              </li>
+              <li class="hero-stat">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span><strong>87%</strong> вопросов решает AI</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero__stage">
+            <div class="flow" aria-label="Пример автоматизированного сценария ReplyAI">
+              <div class="integration-node integration-node--telegram" aria-label="Telegram">
+                <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+              </div>
+              <div class="integration-node integration-node--whatsapp" aria-label="WhatsApp">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              </div>
+              <div class="integration-node integration-node--gmail" aria-label="Email">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </div>
+              <div class="integration-node integration-node--chat" aria-label="Чат на сайте">
+                <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+              </div>
+              <div class="integration-node integration-node--calendar" aria-label="Календарь">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+              </div>
+
+              <article class="message-card message-card--telegram">
+                <span class="card-icon card-icon--telegram" aria-hidden="true">
+                  <i class="fa-brands fa-telegram"></i>
+                </span>
+                <span class="card-copy">
+                  <strong>Сколько стоит?</strong>
+                  <time datetime="10:24">10:24</time>
+                </span>
+              </article>
+
+              <article class="message-card message-card--whatsapp">
+                <span class="card-icon card-icon--whatsapp" aria-hidden="true">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </span>
+                <span class="card-copy">
+                  <strong>Можно консультацию?</strong>
+                  <time datetime="10:28">10:28</time>
+                </span>
+              </article>
+
+              <article class="message-card message-card--email">
+                <span class="card-icon card-icon--email" aria-hidden="true">
+                  <i class="fa-solid fa-envelope"></i>
+                </span>
+                <span class="card-copy">
+                  <strong>Есть свободный слот?</strong>
+                  <time datetime="10:31">10:31</time>
+                </span>
+              </article>
+
+              <article class="result-card result-card--reply">
+                <span class="card-icon card-icon--soft-blue" aria-hidden="true">
+                  <i class="fa-solid fa-paper-plane"></i>
+                </span>
+                <span class="card-copy">
+                  <strong>Ответ отправлен</strong>
+                  <time datetime="10:24">10:24</time>
+                </span>
+                <i class="result-check fa-solid fa-circle-check" aria-hidden="true"></i>
+              </article>
+
+              <article class="result-card result-card--lead">
+                <span class="card-icon card-icon--soft-orange" aria-hidden="true">
+                  <i class="fa-regular fa-user"></i>
+                </span>
+                <span class="card-copy">
+                  <strong>Лид квалифицирован</strong>
+                  <time datetime="10:28">10:28</time>
+                </span>
+                <i class="result-check fa-solid fa-circle-check" aria-hidden="true"></i>
+              </article>
+
+              <article class="result-card result-card--meeting">
+                <span class="card-icon card-icon--soft-blue" aria-hidden="true">
+                  <i class="fa-regular fa-calendar-check"></i>
+                </span>
+                <span class="card-copy">
+                  <strong>Встреча назначена</strong>
+                  <time datetime="10:32">10:32</time>
+                </span>
+                <i class="result-check fa-solid fa-circle-check" aria-hidden="true"></i>
+              </article>
+
+              <div class="status-pill status-pill--processing">
+                <span class="status-pill__icon status-pill__icon--orange" aria-hidden="true">
+                  <i class="fa-solid fa-bolt"></i>
+                </span>
+                <span>AI обрабатывает</span>
+                <span class="status-pill__dots" aria-hidden="true">•••</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="loader" aria-hidden="true">
+          <span class="loader__ring"></span>
+        </div>
+      </section>
+
+      <section class="section section--integrations" id="integrations" aria-labelledby="integrations-title">
+        <div class="section__inner">
+          <p class="eyebrow"><i class="fa-solid fa-diamond" aria-hidden="true"></i>Интеграции</p>
+          <h2 class="section__title" id="integrations-title">
+            <span class="accent">Один AI</span> для всех<br />ваших каналов
+          </h2>
+          <p class="section__lead">
+            ReplyAI работает там, где общаются ваши клиенты.
+            Подключите каналы и управляйте всем из одного места.
+          </p>
+
+          <ul class="channel-grid">
+            <li class="channel-card"><span class="channel-card__icon" style="--tint:#229ed9"><i class="fa-brands fa-telegram"></i></span><strong>Telegram</strong><span class="channel-card__state"><i class="fa-solid fa-check"></i>Подключено</span></li>
+            <li class="channel-card"><span class="channel-card__icon" style="--tint:#18bc58"><i class="fa-brands fa-whatsapp"></i></span><strong>WhatsApp</strong><span class="channel-card__state"><i class="fa-solid fa-check"></i>Подключено</span></li>
+            <li class="channel-card"><span class="channel-card__icon" style="--tint:#e94335"><i class="fa-solid fa-envelope"></i></span><strong>Gmail</strong><span class="channel-card__state"><i class="fa-solid fa-check"></i>Подключено</span></li>
+            <li class="channel-card"><span class="channel-card__icon" style="--tint:#2044f4"><i class="fa-solid fa-comment-dots"></i></span><strong>Чат на сайте</strong><span class="channel-card__state"><i class="fa-solid fa-check"></i>Подключено</span></li>
+            <li class="channel-card"><span class="channel-card__icon" style="--tint:#0f7fd4"><i class="fa-solid fa-chart-line"></i></span><strong>amoCRM</strong><span class="channel-card__state"><i class="fa-solid fa-check"></i>Подключено</span></li>
+            <li class="channel-card"><span class="channel-card__icon" style="--tint:#1f6fd0"><i class="fa-solid fa-briefcase"></i></span><strong>Битрикс24</strong><span class="channel-card__state"><i class="fa-solid fa-check"></i>Подключено</span></li>
+            <li class="channel-card"><span class="channel-card__icon" style="--tint:#f76a1c"><i class="fa-regular fa-calendar"></i></span><strong>Google Calendar</strong><span class="channel-card__state"><i class="fa-solid fa-check"></i>Подключено</span></li>
+          </ul>
+
+          <p class="trust-badge">
+            <span class="trust-badge__icon"><i class="fa-solid fa-shield-halved"></i></span>
+            <span><strong>Безопасно и надёжно</strong>Данные под защитой</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--flow" id="how" aria-labelledby="how-title">
+        <div class="section__inner">
+          <h2 class="section__title section__title--left" id="how-title">
+            Как работает <span class="accent">ReplyAI</span>
+          </h2>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step__icon" style="--tint:#229ed9"><i class="fa-brands fa-telegram"></i></span>
+              <p class="step__name">Новое сообщение</p>
+              <div class="mini-card">
+                <p class="mini-card__label">Клиент</p>
+                <p class="mini-card__text">Сколько стоит разработка сайта?</p>
+                <p class="mini-card__meta"><i class="fa-brands fa-telegram"></i>Пришло в Telegram</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__icon" style="--tint:#2044f4"><i class="fa-solid fa-brain"></i></span>
+              <p class="step__name">ReplyAI понимает</p>
+              <div class="mini-card">
+                <dl class="kv"><dt>Intent</dt><dd>Pricing</dd><dt>Service</dt><dd>Website</dd><dt>Language</dt><dd>RU</dd><dt>Lead score</dt><dd>92</dd></dl>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__icon" style="--tint:#2044f4"><i class="fa-solid fa-comment-dots"></i></span>
+              <p class="step__name">Отвечает клиенту</p>
+              <div class="mini-card">
+                <p class="mini-card__text">Стоимость разработки сайта зависит от задач. Могу сориентировать по срокам. Удобно созвониться?</p>
+                <p class="mini-card__meta"><i class="fa-solid fa-bolt"></i>ReplyAI · 2.4 сек</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__icon" style="--tint:#2044f4"><i class="fa-regular fa-user"></i></span>
+              <p class="step__name">Квалифицирует</p>
+              <div class="mini-card">
+                <dl class="kv"><dt>Бюджет</dt><dd>100–150k ₽</dd><dt>Готов купить</dt><dd>Да</dd><dt>Приоритет</dt><dd>High</dd><dt>Score</dt><dd>92</dd></dl>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__icon" style="--tint:#22c55e"><i class="fa-solid fa-check"></i></span>
+              <p class="step__name">Передаёт в CRM<br />или записывает</p>
+              <div class="mini-card">
+                <p class="mini-card__text"><strong>Лид квалифицирован</strong></p>
+                <p class="mini-card__meta"><i class="fa-regular fa-calendar-check"></i>Встреча запланирована на 06:30</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--understand" aria-labelledby="understand-title">
+        <div class="section__inner">
+          <h2 class="section__title section__title--left" id="understand-title">
+            Понимает клиента,<br />а не ищет слово в скрипте
+          </h2>
+
+          <div class="split">
+            <div class="chat">
+              <article class="bubble bubble--client">
+                <span class="bubble__avatar"><i class="fa-regular fa-user"></i></span>
+                <div>
+                  <p class="bubble__who">Клиент</p>
+                  <p>Здравствуйте! Интересует интеграция с amoCRM. Сколько стоит?</p>
+                  <time datetime="10:21">10:21</time>
+                </div>
+              </article>
+              <article class="bubble bubble--bot">
+                <span class="bubble__avatar bubble__avatar--bot"><i class="fa-solid fa-bolt"></i></span>
+                <div>
+                  <p class="bubble__who">ReplyAI</p>
+                  <p>Интеграция с amoCRM входит в тариф Business. Могу рассказать подробнее и предложить решение под ваш отдел.</p>
+                  <time datetime="10:22">10:22</time>
+                </div>
+              </article>
+              <article class="bubble bubble--client">
+                <span class="bubble__avatar"><i class="fa-regular fa-user"></i></span>
+                <div>
+                  <p class="bubble__who">Клиент</p>
+                  <p>Отлично. А можно посмотреть кейсы?</p>
+                  <time datetime="10:23">10:23</time>
+                </div>
+              </article>
+            </div>
+
+            <aside class="analysis">
+              <p class="analysis__title">Анализ ReplyAI</p>
+              <dl class="kv kv--wide">
+                <dt>Intent</dt><dd>Interested</dd>
+                <dt>Sentiment</dt><dd>Positive</dd>
+                <dt>Budget</dt><dd>100–150k ₽</dd>
+                <dt>Priority</dt><dd>High</dd>
+                <dt>Next action</dt><dd>Отправить кейсы</dd>
+              </dl>
+              <p class="analysis__score">
+                <span class="analysis__score-label"><i class="fa-solid fa-bolt"></i>Lead score</span>
+                <span class="score-ring score-ring--lg">92</span>
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--knowledge" aria-labelledby="knowledge-title">
+        <div class="section__inner">
+          <h2 class="section__title section__title--left" id="knowledge-title">
+            Научите <span class="accent">ReplyAI</span> всему,<br />что знает ваша команда
+          </h2>
+
+          <div class="split split--knowledge">
+            <div class="panel">
+              <p class="panel__title">Источники знаний</p>
+              <ul class="file-list">
+                <li><span class="file-list__icon" style="--tint:#e94335"><i class="fa-regular fa-file-pdf"></i></span><span>price-list.pdf</span><em>240 КБ</em></li>
+                <li><span class="file-list__icon" style="--tint:#2044f4"><i class="fa-regular fa-file-lines"></i></span><span>FAQ.docx</span><em>1.2 МБ</em></li>
+                <li><span class="file-list__icon" style="--tint:#22c55e"><i class="fa-regular fa-file-word"></i></span><span>договор.docx</span><em>532 КБ</em></li>
+                <li><span class="file-list__icon" style="--tint:#f76a1c"><i class="fa-solid fa-globe"></i></span><span>website.com</span><em>—</em></li>
+              </ul>
+              <button class="panel__action" type="button"><i class="fa-solid fa-plus"></i>Добавить источник</button>
+            </div>
+
+            <div class="panel panel--index">
+              <span class="index-orb" aria-hidden="true"><i class="fa-solid fa-globe"></i></span>
+              <p class="index-orb__count">247</p>
+              <p class="index-orb__label">строки проиндексировано</p>
+              <p class="index-orb__meta">Обновление 2 часа назад</p>
+            </div>
+
+            <div class="panel">
+              <div class="chat chat--compact">
+                <article class="bubble bubble--client">
+                  <div><p class="bubble__who">Клиент</p><p>Какие есть способы оплаты?</p><time datetime="10:20">10:20</time></div>
+                </article>
+                <article class="bubble bubble--bot">
+                  <div>
+                    <p class="bubble__who">ReplyAI</p>
+                    <p>Мы принимаем оплату по счёту для юридических лиц, банковской картой и на сайте по СБП. Подробнее в разделе «Оплата».</p>
+                    <p class="source-tag"><i class="fa-regular fa-file-lines"></i>Источник: FAQ.docx (стр. 12)</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--handoff" aria-labelledby="handoff-title">
+        <div class="section__inner">
+          <h2 class="section__title section__title--left" id="handoff-title">
+            Когда нужен человек —<br /><span class="accent">ReplyAI</span> передаст диалог
+          </h2>
+
+          <div class="split">
+            <div class="chat">
+              <article class="bubble bubble--client">
+                <span class="bubble__avatar"><i class="fa-regular fa-user"></i></span>
+                <div><p class="bubble__who">Клиент</p><p>Хотим подключить сервис сразу для 18 филиалов. Можно обсудить индивидуальные условия?</p><time datetime="10:26">10:26</time></div>
+              </article>
+              <article class="bubble bubble--bot">
+                <span class="bubble__avatar bubble__avatar--bot"><i class="fa-solid fa-bolt"></i></span>
+                <div><p class="bubble__who">ReplyAI</p><p>Это крупный проект. Передаю вас менеджеру — он свяжется с вами в ближайшее время.</p><time datetime="10:26">10:26</time></div>
+              </article>
+            </div>
+
+            <ol class="handoff">
+              <li><span class="handoff__icon" style="--tint:#2044f4"><i class="fa-solid fa-star"></i></span><strong>Крупный лид найден</strong><span>Бюджет и объём выше порога</span></li>
+              <li><span class="handoff__icon" style="--tint:#2044f4"><i class="fa-solid fa-list"></i></span><strong>Диалог обобщён</strong><span>Суть запроса в двух строках</span></li>
+              <li><span class="handoff__icon" style="--tint:#f76a1c"><i class="fa-solid fa-bell"></i></span><strong>Менеджер уведомлён</strong><span>Пуш в CRM и в мессенджер</span></li>
+              <li><span class="handoff__icon" style="--tint:#22c55e"><i class="fa-regular fa-user"></i></span><strong>Человек подключился</strong><span>Вся история диалога рядом</span></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--inbox" aria-labelledby="inbox-title">
+        <div class="section__inner">
+          <h2 class="section__title section__title--left" id="inbox-title">Все диалоги в одном окне</h2>
+
+          <div class="app">
+            <aside class="app__nav">
+              <p class="app__brand"><span class="brand__mark"><i class="fa-solid fa-bolt"></i></span>ReplyAI</p>
+              <ul>
+                <li class="is-active"><i class="fa-solid fa-inbox"></i>Входящие<em>24</em></li>
+                <li><i class="fa-solid fa-spinner"></i>В работе<em>12</em></li>
+                <li><i class="fa-solid fa-layer-group"></i>Все<em>136</em></li>
+                <li><i class="fa-regular fa-clock"></i>Отложенные<em>8</em></li>
+                <li><i class="fa-solid fa-robot"></i>Боты<em>3</em></li>
+                <li><i class="fa-solid fa-chart-simple"></i>Аналитика</li>
+              </ul>
+            </aside>
+
+            <div class="app__list">
+              <p class="app__list-title">Входящие</p>
+              <ul>
+                <li class="is-active"><span class="app__avatar">АС</span><span><strong>Алексей Смирнов</strong><em>Сколько стоит разработка сайта?</em></span><time datetime="10:24">10:24</time></li>
+                <li><span class="app__avatar">МИ</span><span><strong>Мария Иванова</strong><em>Нужна интеграция с CRM</em></span><time datetime="10:15">10:15</time></li>
+                <li><span class="app__avatar">ОП</span><span><strong>ООО «Прайм»</strong><em>Запрос коммерческого предложения</em></span><time datetime="09:58">09:58</time></li>
+                <li><span class="app__avatar">ИП</span><span><strong>Иван Петров</strong><em>Есть вопрос по тарифам</em></span><time datetime="09:41">09:41</time></li>
+              </ul>
+            </div>
+
+            <div class="app__chat">
+              <p class="app__chat-head"><span class="app__avatar">АС</span><span><strong>Алексей Смирнов</strong><em>Telegram</em></span></p>
+              <div class="chat chat--compact">
+                <article class="bubble bubble--client"><div><p>Сколько стоит разработка сайта?</p><time datetime="10:24">10:24</time></div></article>
+                <article class="bubble bubble--bot"><div><p>Стоимость зависит от задач. Могу сориентировать по срокам. Удобно созвониться?</p><time datetime="10:24">10:24</time></div></article>
+                <article class="bubble bubble--client"><div><p>Да, давайте созвонимся</p><time datetime="10:26">10:26</time></div></article>
+              </div>
+            </div>
+
+            <aside class="app__side">
+              <p class="app__side-title">Lead score 92</p>
+              <div class="meter"><span style="--value:92%"></span></div>
+              <dl class="kv">
+                <dt>Намерение</dt><dd>Покупка</dd>
+                <dt>Бюджет</dt><dd>100–150k ₽</dd>
+                <dt>Канал</dt><dd>Telegram</dd>
+                <dt>Приоритет</dt><dd>High</dd>
+              </dl>
+              <button class="btn btn--primary btn--sm" type="button">Переключить диалог</button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--automation" aria-labelledby="automation-title">
+        <div class="section__inner">
+          <h2 class="section__title section__title--left" id="automation-title">Ответ — только начало</h2>
+
+          <div class="split split--automation">
+            <div class="panel graph">
+              <ol class="graph__row">
+                <li><span class="graph__node" style="--tint:#229ed9"><i class="fa-brands fa-telegram"></i></span>Входящее</li>
+                <li><span class="graph__node" style="--tint:#111827"><i class="fa-solid fa-bolt"></i></span>ReplyAI</li>
+                <li><span class="graph__node graph__node--diamond" style="--tint:#2044f4"><i class="fa-solid fa-code-branch"></i></span>Квалифицирован?</li>
+              </ol>
+              <ul class="graph__branches">
+                <li><span class="graph__tag graph__tag--yes">Да</span><span class="graph__node" style="--tint:#0f7fd4"><i class="fa-solid fa-chart-line"></i></span>Сделка в CRM</li>
+                <li><span class="graph__tag graph__tag--yes">Да</span><span class="graph__node" style="--tint:#f76a1c"><i class="fa-solid fa-bell"></i></span>Уведомить отдел</li>
+                <li><span class="graph__tag graph__tag--yes">Да</span><span class="graph__node" style="--tint:#2044f4"><i class="fa-regular fa-calendar-check"></i></span>Записать на встречу</li>
+                <li><span class="graph__tag graph__tag--no">Нет</span><span class="graph__node" style="--tint:#66758f"><i class="fa-solid fa-comment-dots"></i></span>Догреть рассылкой</li>
+              </ul>
+            </div>
+
+            <div class="panel">
+              <p class="panel__title">Готовые сценарии</p>
+              <ul class="preset-list">
+                <li><span class="preset-list__icon" style="--tint:#2044f4"><i class="fa-solid fa-cart-shopping"></i></span><span><strong>Продажи</strong>Квалификация лидов и передача в CRM</span></li>
+                <li><span class="preset-list__icon" style="--tint:#22c55e"><i class="fa-solid fa-headset"></i></span><span><strong>Поддержка</strong>Ответы на вопросы по базе знаний</span></li>
+                <li><span class="preset-list__icon" style="--tint:#f76a1c"><i class="fa-regular fa-calendar"></i></span><span><strong>Запись</strong>Запись на встречу в календарь</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--analytics" aria-labelledby="analytics-title">
+        <div class="section__inner">
+          <h2 class="section__title section__title--left" id="analytics-title">
+            Видно не только сообщения.<br />Видно весь процесс.
+          </h2>
+
+          <div class="split split--analytics">
+            <ul class="stat-grid">
+              <li><strong>1 284</strong><span>Диалогов за месяц</span><em class="up"><i class="fa-solid fa-arrow-up"></i>18% к прошлому</em></li>
+              <li><strong>87%</strong><span>Решает AI</span><em class="up"><i class="fa-solid fa-arrow-up"></i>5%</em></li>
+              <li><strong>2.4 сек</strong><span>Среднее время ответа</span><em class="down"><i class="fa-solid fa-arrow-down"></i>0.6 сек</em></li>
+              <li><strong>142</strong><span>Квалифицированных лида</span><em class="up"><i class="fa-solid fa-arrow-up"></i>24%</em></li>
+            </ul>
+
+            <div class="panel">
+              <p class="panel__title">Динамика диалогов</p>
+              <svg class="chart" viewBox="0 0 420 150" role="img" aria-label="График роста числа диалогов за две недели">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2044f4" stop-opacity="0.20" />
+                    <stop offset="100%" stop-color="#2044f4" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <g class="chart__grid">
+                  <line x1="0" y1="20" x2="420" y2="20" /><line x1="0" y1="60" x2="420" y2="60" />
+                  <line x1="0" y1="100" x2="420" y2="100" /><line x1="0" y1="140" x2="420" y2="140" />
+                </g>
+                <path class="chart__area" fill="url(#chartFill)" d="M0,118 L60,110 L120,96 L180,84 L240,62 L300,54 L360,32 L420,18 L420,150 L0,150 Z" />
+                <path class="chart__line" d="M0,118 L60,110 L120,96 L180,84 L240,62 L300,54 L360,32 L420,18" />
+                <circle class="chart__dot" cx="420" cy="18" r="4.5" />
+              </svg>
+              <p class="chart__axis"><span>7 авг</span><span>10 авг</span><span>13 авг</span><span>16 авг</span><span>19 авг</span></p>
+            </div>
+
+            <div class="panel">
+              <p class="panel__title">Топ вопросов</p>
+              <ul class="bar-list">
+                <li><span>Стоимость услуг</span><span class="bar"><em style="--value:100%"></em></span><b>28%</b></li>
+                <li><span>Интеграции</span><span class="bar"><em style="--value:75%"></em></span><b>21%</b></li>
+                <li><span>Сроки разработки</span><span class="bar"><em style="--value:61%"></em></span><b>17%</b></li>
+                <li><span>Поддержка</span><span class="bar"><em style="--value:46%"></em></span><b>13%</b></li>
+                <li><span>Другое</span><span class="bar"><em style="--value:39%"></em></span><b>11%</b></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--cta" aria-labelledby="cta-title">
+        <div class="section__inner section__inner--cta">
+          <h2 class="section__title" id="cta-title">
+            Ваш следующий клиент<br />уже может вам писать.<br /><span class="accent">ReplyAI</span> ответит первым.
+          </h2>
+          <a class="btn btn--primary btn--lg" href="#hero">Попробовать ReplyAI бесплатно</a>
+          <p class="cta__note">14 дней бесплатно · Без карты · 5 минут на настройку</p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
